@@ -35,7 +35,7 @@ Although Home Assistant has its own official iCloud component, iCloud3 goes far 
 
 #### Special Zone Tracking
 
-- **Stationary Zone** - A dynamic *Stationary Zone* is created when the device has not moved for a while (doctor's office, store, friend's house). This helps conserve battery life.
+- **Stationary Zone** - A dynamic *Stationary Zone* is created when the device has not moved for a while (doctor's office, store, friend's house). The place name or address from OpenStreetMap provides an easily recognizable name.
 - **Zone monitoring** - The number of devices in each zone is displayed when a device is updated.
 - **Zone Distance Sensor Attributes** - Shows the distance to the center and edge of the Home zone, distance to other zones and distance to other devices.
 
